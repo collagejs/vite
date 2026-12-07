@@ -49,7 +49,7 @@
     "@types/node": "^26.1.1",
     "publint": "^0.3.16",
     "rimraf": "^6.1.2",
-    "vitest": "^4.1.9"
+    "vitest": "^5.1.2"
   },
   "dependencies": {
     "@collagejs/imo": "0.x || 1.x",
